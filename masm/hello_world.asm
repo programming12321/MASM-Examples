@@ -2,7 +2,7 @@
 .STACK 100h
 
 .DATA
-    mensaje DB 'Hello, world from MASM!', 13, 10, '$'
+    print DB 'Hello, world from MASM!', 13, 10, '$'
 
 .CODE
 MAIN PROC
@@ -10,7 +10,7 @@ MAIN PROC
     MOV DS, AX
 
     MOV AH, 09h
-    LEA DX, mensaje
+    LEA DX, print
     INT 21h
 
     MOV AH, 4Ch
